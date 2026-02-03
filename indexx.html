@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio - Nicolas Milowski</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <style>
+
+        /* RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        /* VARIABLES */
+        :root {
+            --primary: #2563eb;
+            --secondary: #7c3aed;
+            --dark: #0f172a;
+            --light: #f8fafc;
+        }
+
+        /* BODY */
+        body {
+            background: #eef2ff;
+            color: #1e293b;
+            line-height: 1.7;
+        }
+
+        /* HEADER */
+        header {
+            min-height: 90vh;
+            background:
+                linear-gradient(135deg, rgba(37, 99, 235, 0.9), rgba(124, 58, 237, 0.9)),
+                url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 52px;
+            margin-bottom: 15px;
+        }
+
+        header p {
+            font-size: 22px;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        header a {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 30px;
+            background: white;
+            color: var(--primary);
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        header a:hover {
+            transform: scale(1.05);
+            background: #e0e7ff;
+        }
+
+        /* NAV */
+        nav {
+            position: sticky;
+            top: 0;
+            background: white;
+            padding: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            z-index: 10;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 90px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 60px;
+            color: var(--dark);
+        }
+
+        /* CARDS */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 35px;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        /* LIST */
+        ul {
+            list-style: none;
+        }
+
+        li {
+            padding: 10px 0;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div>
+        <h1>Nicolas Milowski</h1>
+        <p>Responsable Qualité / QHSE - Industrie Agroalimentaire</p>
+        <a href="#contact">Me contacter</a>
+    </div>
+</header>
+
+<!-- NAV -->
+<nav>
+    <a href="#presentation">Présentation</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#competences">Compétences</a>
+    <a href="#softskills">Soft Skills</a>
+    <a href="#informatique">Informatique</a>
+    <a href="#langues">Langues</a>
+    <a href="#interets">Centres d'intérêt</a>
+    <a href="#poste">Poste recherché</a>
+    <a href="#recommandations">Recommandations</a>
+<a href="#contactspro">Contacts Professionnels</a>
+    </nav>
+
+<!-- PRESENTATION -->
+<section id="presentation">
+    <h2>Présentation</h2>
+    <div class="card">
+        <p>
+            Je m'appelle Nicolas MILOWSKI, j’ai 54 ans et je réside à Saint-Laurent-Blangy.Je suis né le 26 décembre 1971 à Lille.
+            Professionnel sérieux, organisé et motivé, je recherche un poste de Responsable Qualité Agroalimentaire.
+        </p>
+    </div>
+</section>
+
+<!-- PARCOURS -->
+<section id="parcours">
+    <h2>Parcours Professionnel</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Responsable Qualité / QHSE</h3>
+            <p><strong>Entreprise :</strong> TERKEN</p>
+            <p><strong>Période :</strong> 2018 – 2024</p>
+            <ul>
+                <li>Mise en place et pilotage du système QHSE</li>
+                <li>Audits internes et externes</li>
+                <li>Gestion documentaire</li>
+                <li>Suivi des non-conformités et plans d’actions</li>
+                <li>Relation avec organismes certificateurs</li>
+            </ul>
+        </div>
+
+<div class="card">
+            <h3>Responsable Qualité / QHSE</h3>
+            <p><strong>Entreprise :</strong> MADRANGE</p>
+            <p><strong>Période :</strong> 2018 – 2024</p>
+            <ul>
+                <li>Mise en place et pilotage du système QHSE</li>
+                <li>Audits internes et externes</li>
+                <li>Gestion documentaire</li>
+                <li>Suivi des non-conformités et plans d’actions</li>
+                <li>Relation avec organismes certificateurs</li>
+            </ul>
+        </div>
+
+<div class="card">
+            <h3>Responsable Qualité / QHSE</h3>
+            <p><strong>Entreprise :</strong> LMV (Le Magicien Vert)-Groupe Perkins Food</p>
+            <p><strong>Période :</strong> 2018 – 2024</p>
+            <ul>
+                <li>Mise en place et pilotage du système QHSE</li>
+                <li>Audits internes et externes</li>
+                <li>Gestion documentaire</li>
+                <li>Suivi des non-conformités et plans d’actions</li>
+                <li>Relation avec organismes certificateurs</li>
+            </ul>
+        </div>
+
+<div class="card">
+            <h3>Responsable Qualité / QHSE</h3>
+            <p><strong>Entreprise :</strong> CHARLES AMANT</p>
+            <p><strong>Période :</strong> 12/2005 - 11/2009</p>
+            <ul>
+                <li>Mise en place et pilotage du système QHSE</li>
+                <li>Audits internes et externes</li>
+                <li>Gestion documentaire</li>
+                <li>Suivi des non-conformités et plans d’actions</li>
+                <li>Relation avec organismes certificateurs</li>
+            </ul>
+        </div>
+
+<div class="card">
+            <h3>Responsable Qualité / QHSE</h3>
+            <p><strong>Entreprise :</strong> SOREAL</p>
+            <p><strong>Période :</strong> 2018 – 2024</p>
+            <ul>
+                <li>Mise en place et pilotage du système QHSE</li>
+                <li>Audits internes et externes</li>
+                <li>Gestion documentaire</li>
+                <li>Suivi des non-conformités et plans d’actions</li>
+                <li>Relation avec organismes certificateurs</li>
+            </ul>
+        </div>
+
+<div class="card">
+            <h3>Responsable Qualité / QHSE</h3>
+            <p><strong>Entreprise :</strong> UCCOAR</p>
+            <p><strong>Période :</strong> 2018 – 2024</p>
+            <ul>
+                <li>Mise en place et pilotage du système QHSE</li>
+                <li>Audits internes et externes</li>
+                <li>Gestion documentaire</li>
+                <li>Suivi des non-conformités et plans d’actions</li>
+                <li>Relation avec organismes certificateurs</li>
+            </ul>
+        </div>
+
+<div class="card">
+            <h3>Responsable Qualité / QHSE</h3>
+            <p><strong>Entreprise :</strong> JB VIANDE</p>
+            <p><strong>Période :</strong> 2014 - </p>
+            <ul>
+                <li>Mise en place et pilotage du système QHSE</li>
+                <li>Audits internes et externes</li>
+                <li>Gestion documentaire</li>
+                <li>Suivi des non-conformités et plans d’actions</li>
+                <li>Relation avec organismes certificateurs</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Responsable Qualité</h3>
+            <p><strong>Entreprise :</strong> TERRENA</p>
+            <p><strong>Période :</strong> 2010 – 2018</p>
+            <ul>
+                <li>Déploiement des procédures qualité</li>
+                <li>Suivi des indicateurs qualité</li>
+                <li>Gestion des réclamations clients</li>
+                <li>Amélioration continue</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Auditeur / Chargé Qualité</h3>
+            <p><strong>Entreprise :</strong> DNV</p>
+            <p><strong>Période :</strong> 2005 – 2010</p>
+            <ul>
+                <li>Audits de systèmes de management</li>
+                <li>Accompagnement des entreprises</li>
+                <li>Rédaction de rapports d’audit</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<!-- COMPETENCES -->
+<section id="competences">
+    <h2>Compétences</h2>
+    <div class="cards">
+
+        <div class="card">
+            <ul>
+                <li>Management d'équipes</li>
+                <li>Référentiels: ISO 9001 v2015, ISO 14001, OHSAS, ISO 22000, IFS, BRC, ISO 26000, ISO 45001, ISO 5001, FSSC 22000</li>
+                <li>Certifications Produits</li>
+                <li>KPI & Tableaux de bord</li>
+		<li>Pratique de l'Audits</li>
+		<li>Gestion de crise, projet et budget QHSE, résolution de problèmes</li>
+		<li>Outils d'amélioration continu</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <ul>
+                <li>Sécurité & Santé des personnes, des biens et des installations, relations avec instance</li>
+                <li>Veille réglementaire et normative QHSSE / SDA</li>
+                <li>Suivi indicateurs qualité</li>
+                <li>Maîtrise du droit et des affaires réglementaires</li>
+		<li>Politique QHSSE/SDA/ST: définition, déploiement et animation</li>
+		<li>HACCP, microbiologie alimentaire, allergènes, substances émergentes</li>
+		<li>Environnement, développement durable et RSE</li>
+		<li>Conception, industrialisation produits process</li>
+
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<!-- SOFT SKILLS -->
+<section id="softskills">
+    <h2>Soft Skills</h2>
+    <div class="cards">
+
+        <div class="card">
+            <ul>
+                <li>Organisé</li>
+                <li>Rigoureux</li>
+                <li>Autonome</li>
+                <li>Esprit d’équipe</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <ul>
+                <li>Bon relationnel</li>
+                <li>Capacité d’analyse</li>
+                <li>Sens des responsabilités</li>
+                <li>Force de proposition</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<!-- INFORMATIQUE -->
+<section id="informatique">
+    <h2>Informatique</h2>
+    <div class="cards">
+
+        <div class="card">
+            <ul>
+                <li>Word</li>
+                <li>Excel</li>
+                <li>PowerPoint</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <ul>
+                <li>Trace One</li>
+                <li>ERP</li>
+                <li>Outils collaboratifs</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<!-- LANGUES -->
+<section id="langues">
+    <h2>Langues</h2>
+    <div class="cards">
+
+        <div class="card">
+            <ul>
+                <li>Français : Langue maternelle</li>
+                <li>Anglais : Professionnel</li>
+                <li>Espagnol : Professionnel</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<!-- CENTRES D'INTERET -->
+<section id="interets">
+    <h2>Centres d'intérêt</h2>
+    <div class="cards">
+
+        <div class="card">
+            <ul>
+                <li>Musique</li>
+                <li>Sport de voile</li>
+                <li>Voyages</li>
+		<li>Cinéma</li>
+		<li>Lecture</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<!-- POSTE -->
+<section id="poste">
+    <h2>Poste Recherché</h2>
+    <div class="card">
+        <p><strong>Poste :</strong> Responsable QHSE / Auditeur Qualité</p>
+        <p><strong>Secteur :</strong> Agroalimentaire</p>
+        <p><strong>Contrat :</strong> CDI / CDD</p>
+        <p><strong>Disponibilité :</strong> Immédiate</p>
+    </div>
+</section>
+
+<!-- RECOMMANDATIONS -->
+<section id="recommandations">
+    <h2>Lettres de Recommandation</h2>
+    <div class="card">
+        <p>Vous pouvez consulter mes lettres de recommandation :</p>
+        <ul>
+            <li>Lettre de recommandation – Entreprise 1 (PDF)</li>
+            <li>Lettre de recommandation – Entreprise 2 (PDF)</li>
+        </ul>
+    </div>
+</section>
+
+<!-- CONTACTS PRO -->
+<section id="contactspro">
+    <h2>Contacts Professionnels</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Entreprise TERRENA</h3>
+            <ul>
+                <li>Nom : Claude GUILLAUMOT</li>
+                <li>Fonction : Directeur Qualité Groupe TERRENA</li>
+                <li>Email : c.guillaumot@terrena.fr</li>
+                <li>Téléphone : 02 41 23 55 55</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Entreprise CHARLES AMANT (Groupe AMARIS)</h3>
+            <ul>
+                <li>Nom : Dominique SORDEL</li>
+                <li>Fonction : Directeur Technique</li>
+                <li>Email : d.sordel@orange.fr</li>
+                <li>Téléphone : 06 11 11 11 11</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Entreprise DNV</h3>
+            <ul>
+                <li>Nom : Pierre BOUCHET</li>
+                <li>Fonction : Food and Beverage Manager</li>
+                <li>Email : pierre.bouchet@DNV.com</li>
+                <li>Téléphone : 06 62 39 14 25</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+        <p>📞 06 43 46 22 95</p>
+        <p>✉️ nicolasmilowski4@gmail.com</p>
+        <p>📍 Saint-Laurent-Blangy</p>
+        <p>🖇️​ https://www.linkedin.com/in/nicolas-milowski-97705a1b3/</p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 - Nicolas Milowski | Portfolio
+</footer>
+
+</body>
+</html>
+
